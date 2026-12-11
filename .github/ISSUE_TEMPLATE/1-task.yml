@@ -7,7 +7,7 @@ body:
     id: req
     attributes:
       label: 요구사항 ID
-      description: ktl-hub/docs/01-요구사항명세.md 의 ID (없으면 "없음")
+      description: ktl-desktop/docs 의 해당 문서 · 항목 (없으면 "없음")
       placeholder: REQ-B1-03
     validations:
       required: true
