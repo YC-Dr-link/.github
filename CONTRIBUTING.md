@@ -1,11 +1,9 @@
 # 기여 규칙 (요약)
 
-전체 규칙은 [ktl-hub/docs/05-협업규칙.md](https://github.com/YC-Dr-link/ktl-hub/blob/main/docs/05-협업규칙.md).
+전체 규칙은 [ktl-desktop/CLAUDE.md](https://github.com/YC-Dr-link/ktl-desktop/blob/main/CLAUDE.md), 무엇을 만들지는 [ktl-desktop/docs/00-기준.md](https://github.com/YC-Dr-link/ktl-desktop/blob/main/docs/00-%EA%B8%B0%EC%A4%80.md).
 
-1. **이슈 먼저** — 이슈 없이 작업하지 않는다. 담당자·마일스톤 지정
-2. **브랜치** — `feat/<이슈번호>-<설명>`, main 직접 푸시 불가
-3. **커밋** — `feat: 무엇을 (#이슈번호)`, 하루 한 번 이상 푸시
-4. **PR** — 템플릿대로, 리뷰 짝 승인 1개, CI(`data-guard`) 통과
-5. **병합은 PM만** — 승인 후 "병합 요청 @didgmltmd" 댓글
-6. **시간 기록** — 작업한 이슈에 `/time 1.5h 무엇을` 댓글
-7. **실제 데이터 금지** — 견본 파일·실명·업체명은 어떤 레포에도 올리지 않는다
+1. **기준 문서 먼저** — `docs/`와 어긋나는 일은 하지 않는다. 새 결정은 `docs/00-기준.md` 결정 기록에 날짜 · 근거와 함께 적는다
+2. **브랜치 · PR** — `main`에서 브랜치를 따서 `main`으로 PR 하나씩(다른 PR 위에 쌓지 않음)
+3. **커밋** — 접두사(`feat:` `fix:` `docs:` …)만 영어, 나머지는 한국어. AI 도구 표기를 넣지 않는다
+4. **병합은 PM이** 확인한 뒤에
+5. **실제 데이터 금지** — 견본 파일 · 실명 · 업체명 · 접수번호 · 측정값은 어떤 저장소 · 이슈 · PR에도 올리지 않는다

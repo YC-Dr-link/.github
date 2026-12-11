@@ -1,5 +1,5 @@
 name: 질문 · 계약 변경
-description: 팀 안 질문, 연구원님께 물어볼 것, API·QR·모듈 계약 변경 제안 (ktl-hub에 올리기)
+description: 팀 안 질문, 연구원님께 물어볼 것, API·QR·모듈 계약 변경 제안 (ktl-desktop에 올리기)
 title: "[질문] "
 labels: ["질문"]
 body:

@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 공동개발 문서 (요구사항 · API · 시나리오 · 규칙)
-    url: https://github.com/YC-Dr-link/ktl-hub
+  - name: 기준 문서 (결론 · 결정 기록 · 작업 규칙)
+    url: https://github.com/YC-Dr-link/ktl-desktop/blob/main/docs/00-%EA%B8%B0%EC%A4%80.md
     about: 이슈를 쓰기 전에 문서를 먼저 확인하세요
